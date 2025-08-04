@@ -1,0 +1,763 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAMZA WORLD | Premium Database Services</title>
+  <meta name="description" content="BLACK WORLD Data - Premium SIM Database, CNIC Verification, and Intelligence Services">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Poppins:wght@400;500&family=Alex+Brush&family=Bruno+Ace&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  
+  <style>
+        :root {
+            --primary: #25D366;
+            --secondary: #00FFA3;
+            --dark: #0f1923;
+            --darker: #0a121a;
+            --light: #ece8e1;
+            --accent: #FF4655;
+            
+            --glow: 0 0 15px rgba(37, 211, 102, 0.7);
+            --text-glow: 0 0 10px rgba(37, 211, 102, 0.5);
+        }
+
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+        }
+
+        html, body {
+            font-family: 'Orbitron', sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+            background: var(--darker);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 5px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(45deg, 
+                    transparent 65%, 
+                    rgba(37, 211, 102, 0.03) 65%, 
+                    rgba(37, 211, 102, 0.03) 75%, 
+                    transparent 75%, 
+                    transparent
+                ),
+                linear-gradient(-45deg, 
+                    transparent 65%, 
+                    rgba(37, 211, 102, 0.03) 65%, 
+                    rgba(37, 211, 102, 0.03) 75%, 
+                    transparent 75%, 
+                    transparent
+                );
+            background-size: 30px 30px;
+            z-index: -1;
+            opacity: 0.5;
+            animation: bgMove 60s linear infinite;
+        }
+
+        .header {
+            font-family: 'Alex Brush', cursive;
+            font-size: 4.5rem;
+            font-weight: 400;
+            color: var(--primary);
+            text-shadow: var(--text-glow);
+            margin: 20px 0;
+            position: relative;
+            text-align: center;
+            transform: rotate(-5deg);
+        }
+        
+        .header::after {
+            content: "PREMIUM DATABASE SERVICES";
+            position: absolute;
+            bottom: -15px;
+            left: 0;
+            width: 100%;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            color: var(--primary);
+            opacity: 0.8;
+            transform: rotate(0);
+        }
+
+        .card {
+            background: rgba(15, 25, 35, 0.8);
+            border-radius: 5px;
+            border-top: 1px solid rgba(37, 211, 102, 0.3);
+            border-left: 1px solid rgba(37, 211, 102, 0.3);
+            box-shadow: 
+                0 10px 30px rgba(0, 0, 0, 0.5),
+                inset 0 0 15px rgba(37, 211, 102, 0.1);
+            padding: 30px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(5px);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .card.animate-in {
+            opacity: 1;
+            transform: translateY(0);
+            transition: all 0.5s ease;
+        }
+        
+        .card.animate-out {
+            opacity: 0;
+            transform: translateY(-20px);
+            transition: all 0.5s ease;
+        }
+        
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                90deg,
+                transparent,
+                rgba(37, 211, 102, 0.1),
+                transparent
+            );
+            transition: 0.5s;
+        }
+        
+        .card:hover::before {
+            left: 100%;
+        }
+        
+        .card::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(
+                135deg,
+                rgba(37, 211, 102, 0.05) 0%,
+                rgba(37, 211, 102, 0.01) 50%,
+                rgba(37, 211, 102, 0.05) 100%
+            );
+            z-index: -1;
+            animation: internalGlow 3s infinite alternate;
+        }
+
+        @keyframes internalGlow {
+            0% { opacity: 0.1; }
+            50% { opacity: 0.05; }
+            100% { opacity: 0.1; }
+        }
+
+        .card h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: 600;
+            color: var(--secondary);
+            letter-spacing: 1px;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+        
+        .card h2::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 2px;
+            background: var(--primary);
+            box-shadow: var(--glow);
+        }
+
+        .team-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .team-box {
+            background: rgba(10, 18, 26, 0.7);
+            border-radius: 5px;
+            padding: 15px;
+            text-align: center;
+            border: 1px solid rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            min-height: 80px;
+        }
+        
+        .team-box::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                90deg,
+                transparent,
+                rgba(37, 211, 102, 0.1),
+                transparent
+            );
+            animation: serviceGlow 3s infinite;
+        }
+        
+        .team-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+        
+        .team-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.7rem;
+            color: var(--primary);
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        
+        .team-name {
+            font-family: 'Bruno Ace', cursive;
+            font-size: 1.2rem;
+            color: var(--light);
+            line-height: 1.2;
+            letter-spacing: 1px;
+            text-shadow: 0 0 5px var(--primary);
+        }
+
+        #query {
+            width: 100%;
+            padding: 18px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            text-align: center;
+            background: rgba(10, 18, 26, 0.7);
+            color: var(--light);
+            border: 1px solid rgba(37, 211, 102, 0.3);
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        
+        #query:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 10px var(--primary);
+        }
+        
+        #query::placeholder {
+            color: rgba(255,255,255,0.3);
+            letter-spacing: normal;
+        }
+
+        .search-btn {
+            width: 100%;
+            margin-top: 20px;
+            padding: 16px;
+            font-size: 1.2em;
+            font-weight: 600;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            color: #000;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .search-btn::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, var(--secondary), var(--primary));
+            transition: 0.5s;
+            z-index: -1;
+        }
+        
+        .search-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+        }
+        
+        .search-btn:hover::before {
+            left: 0;
+        }
+
+        .warning {
+            color: rgba(255,255,255,0.5);
+            margin-top: 15px;
+            font-size: 0.9em;
+            text-align: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        #results { margin-top: 20px; }
+
+        .result-box {
+            background: rgba(10, 18, 26, 0.7);
+            border-radius: 5px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(37, 211, 102, 0.2);
+            animation: fadeIn 0.5s ease;
+            transition: all 0.3s ease;
+        }
+        
+        .result-box:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 15px rgba(37, 211, 102, 0.2);
+        }
+
+        .result-box p {
+            font-size: 1rem;
+            margin: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .label {
+            font-weight: 600;
+            color: var(--primary);
+            margin-right: 15px;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .value {
+            font-family: 'Poppins', sans-serif;
+            color: var(--light);
+            text-align: right;
+            word-break: break-all;
+        }
+
+        #noData {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 5px;
+            background: rgba(10, 18, 26, 0.7);
+            border: 1px solid rgba(255, 70, 85, 0.3);
+            color: rgba(255,255,255,0.7);
+            line-height: 1.7;
+            text-align: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .service-list {
+            list-style-type: none;
+            padding: 0;
+            font-size: 1rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        
+        @media (max-width: 600px) {
+            .service-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .service-list li {
+            padding: 12px;
+            background: rgba(10, 18, 26, 0.5);
+            border-radius: 5px;
+            border-left: 3px solid var(--primary);
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-list li::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                90deg,
+                transparent,
+                rgba(37, 211, 102, 0.1),
+                transparent
+            );
+            animation: serviceGlow 3s infinite;
+        }
+        
+        .service-list li:hover {
+            background: rgba(10, 18, 26, 0.8);
+            transform: translateX(5px);
+        }
+
+        .service-list li::after {
+            content: "»";
+            margin-right: 10px;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .social-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-btn {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+        
+        .wa-btn {
+            background: linear-gradient(90deg, var(--primary), #128C7E);
+            color: #000;
+        }
+        
+        .ig-btn {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+            color: white;
+        }
+        
+        .social-btn i {
+            margin-right: 8px;
+            font-size: 1.2rem;
+        }
+        
+        .social-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .disclaimer {
+            position: relative;
+            border: 1px solid rgba(255, 70, 85, 0.3);
+            background: rgba(255, 70, 85, 0.05);
+        }
+        
+        .disclaimer h3 {
+            color: var(--accent) !important;
+        }
+        
+        .disclaimer p {
+            color: rgba(255,255,255,0.7) !important;
+            font-family: 'Poppins', sans-serif;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        footer {
+            padding: 30px 20px;
+            text-align: center;
+            margin-top: 20px;
+            position: relative;
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 1px;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.5);
+        }
+        
+        footer::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+        }
+
+        .hidden { display: none; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes pulse {
+            0% { text-shadow: 0 0 10px rgba(37, 211, 102, 0.5); }
+            100% { text-shadow: 0 0 20px rgba(37, 211, 102, 0.8); }
+        }
+        
+        @keyframes bgMove {
+            0% { background-position: 0 0; }
+            100% { background-position: 1000px 1000px; }
+        }
+        
+        @keyframes serviceGlow {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      HAMZA WORLD
+    </div>
+    
+    <div class="card" id="search-card">
+      <input type="text" id="query" placeholder="ENTER MOBILE e.g. 030000XXXXX">
+      <button class="search-btn" onclick="searchData()">
+        <i class="fas fa-search"></i> SEARCH DATABASE
+      </button>
+      <p class="warning">Enter Number Like This: 030000XXXXX</p>
+      
+      <div class="social-buttons">
+        <a href="https://wa.me/923446333534" class="social-btn wa-btn" target="_blank">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="https://www.instagram.com/leg_endxhamza009?igsh=bjkxZHI1cm45NnNk" class="social-btn ig-btn" target="_blank">
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+      </div>
+    </div>
+    
+    <div id="results"></div>
+    <p class="hidden" id="noData"></p>
+    
+    <div class="card services" id="services-card">
+      <h2><i class="fas fa-crown"></i> PREMIUM SERVICES</h2>
+      <ul class="service-list">
+        <li>Fresh Sim Details with Franchise</li>
+        <li>CNIC Verification with Photos</li>
+        <li>Call Detail Records (CDR)</li>
+        <li>Family Tree & FRC Details</li>
+        <li>Mobile IMEI Tracking</li>
+        <li>SIM Live Location Trace</li>
+        <li>Vehicle Ownership Check</li>
+        <li>Passport Copy & Details</li>
+        <li>Bank Account Verification</li>
+        <li>Social Media Profile Tracing</li>
+        <li>Business Registration Details</li>
+        <li>Utility Connections Info</li>
+      </ul>
+    </div>
+    
+    <div class="card disclaimer" id="disclaimer-card">
+      <h3><i class="fas fa-skull-crossbones"></i> WARNING</h3>
+      <p>
+        UKHAR LU JU UKHAR SAKTA HU!<br>
+        I AM KING OF HACKING<br>
+        I AM OWNER OF BLACK WORLD
+      </p>
+    </div>
+    
+    <div class="card" id="team-card">
+      <h2><i class="fas fa-users"></i> TEAM HAMZA_X_XD</h2>
+      <div class="team-container">
+        <div class="team-box">
+          <div class="team-title">OWNER</div>
+          <div class="team-name">HAMZA</div>
+        </div>
+        <div class="team-box">
+          <div class="team-title">ADMIN 1</div>
+          <div class="team-name">MAHSOOM SAATI</div>
+        </div>
+        <div class="team-box">
+          <div class="team-title">ADMIN 2</div>
+          <div class="team-name">AHMED XD</div>
+        </div>
+        <div class="team-box">
+          <div class="team-title">ADMIN 3</div>
+          <div class="team-name"> LEGEND X</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <footer>
+    <p>© 2025 HAMZA INTELLIGENCE NETWORK | ALL RIGHTS RESERVED</p>
+    <p>v3.1.0 | OPERATION XD</p>
+  </footer>
+
+  <script>
+        const whatsappLink = 'https://wa.me/923446333534';
+        const instagramLink = 'https://www.instagram.com/leg_endxhamza009?igsh=bjkxZHI1cm45NnNk';
+
+        function handleScroll() {
+            const cards = document.querySelectorAll('.card');
+            const windowHeight = window.innerHeight;
+            
+            cards.forEach(card => {
+                const cardPosition = card.getBoundingClientRect().top;
+                const cardHeight = card.offsetHeight;
+                
+                if (cardPosition < windowHeight - cardHeight/3) {
+                    card.classList.add('animate-in');
+                    card.classList.remove('animate-out');
+                } else {
+                    card.classList.add('animate-out');
+                    card.classList.remove('animate-in');
+                }
+            });
+        }
+        
+        window.addEventListener('load', () => {
+            document.querySelector('.header').classList.add('animate__animated', 'animate__fadeInDown');
+            handleScroll();
+            
+            const serviceItems = document.querySelectorAll('.service-list li');
+            serviceItems.forEach((item, index) => {
+                item.style.animationDelay = `${index * 0.1}s`;
+            });
+            
+            const teamBoxes = document.querySelectorAll('.team-box');
+            teamBoxes.forEach((box, index) => {
+                box.style.animationDelay = `${index * 0.2}s`;
+            });
+        });
+        
+        window.addEventListener('scroll', handleScroll);
+        handleScroll();
+
+        function searchData() {
+            const query = document.getElementById("query").value.trim().replace(/\s+/g, '');
+            const url = `https://pakdatabase.site/api/search.php?username=Kami&password=123456&search_term=${encodeURIComponent(query)}`;
+            const resultsContainer = document.getElementById("results");
+            const noData = document.getElementById("noData");
+
+            resultsContainer.innerHTML = '';
+            noData.classList.remove('hidden');
+            noData.textContent = 'INITIATING SEARCH...';
+
+            if (query === '') {
+                noData.classList.remove('hidden');
+                noData.textContent = '⚠️ ERROR: PLEASE ENTER VALID NUMBER';
+                return;
+            }
+
+            noData.innerHTML = `
+                <div style="text-align:center;margin:10px 0;">
+                    <i class="fas fa-circle-notch fa-spin" style="font-size:2em;color:var(--primary);"></i>
+                </div>
+                <p>ACCESSING SECURE DATABASES...</p>
+            `;
+
+            fetch(url)
+                .then(res => res.json())
+                .then(data => {
+                    let output = '';
+                    const numbers = new Set();
+
+                    for (const network in data) {
+                        const records = data[network];
+                        if (Array.isArray(records)) {
+                            records.forEach(entry => {
+                                const mobile = entry.Mobile || entry.SUB_NO || '';
+                                if (!mobile || numbers.has(mobile)) return;
+                                numbers.add(mobile);
+                                
+                                const name = entry.Name || entry.NAME || 'N/A';
+                                const cnic = entry.CNIC || entry.NIC || 'N/A';
+                                const address = entry.Address || entry.ADDRESS || 'N/A';
+                                
+                                output += `
+                                <div class="result-box animate__animated animate__fadeIn">
+                                    <p><span class="label">MOBILE:</span> <span class="value">${mobile}</span></p>
+                                    <p><span class="label">NAME:</span> <span class="value">${name}</span></p>
+                                    <p><span class="label">CNIC:</span> <span class="value">${cnic}</span></p>
+                                    <p><span class="label">ADDRESS:</span> <span class="value">${address}</span></p>
+                                </div>`;
+                            });
+                        }
+                    }
+
+                    if (output) {
+                        resultsContainer.innerHTML = output;
+                        noData.classList.add('hidden');
+                    } else {
+                        noData.innerHTML = `
+                        <h4 style="color:var(--accent);margin-bottom:15px;">PREMIUM DATA REQUIRED</h4>
+                        <p>This number requires fresh franchise data access (Fee: Rs. 200)</p>
+                        <p>Contact admin for premium verification:</p>
+                        <div style="margin-top:20px;">
+                            <a href="${whatsappLink}" class="social-btn wa-btn" style="display:inline-flex;width:auto;padding:10px 20px;" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Admin
+                            </a>
+                        </div>`;
+                    }
+                })
+                .catch(err => {
+                    console.error("API error:", err);
+                    noData.classList.remove('hidden');
+                    noData.innerHTML = `
+                    <h4 style="color:var(--accent);">SYSTEM ERROR</h4>
+                    <p>Database connection failed. Please try again or contact support.</p>
+                    <div style="margin-top:15px;">
+                        <a href="${whatsappLink}" target="_blank" style="color:var(--primary);text-decoration:none;">
+                            <i class="fab fa-whatsapp"></i> Contact Technical Support
+                        </a>
+                    </div>`;
+                });
+        }
+
+        const queryInput = document.getElementById("query");
+        queryInput.addEventListener("focus", function() {
+            this.style.boxShadow = "0 0 15px var(--primary)";
+            this.style.background = "rgba(10, 18, 26, 0.9)";
+        });
+        
+        queryInput.addEventListener("blur", function() {
+            this.style.boxShadow = "none";
+            this.style.background = "rgba(10, 18, 26, 0.7)";
+        });
+  </script>
+</body>
+</html>
